@@ -52,9 +52,9 @@ def contactUrl : String := "mailto:quinn@for-all.dev"
 /-- The expression-of-interest form for the next edition. -/
 def eoiFormUrl : String :=
   "https://docs.google.com/forms/d/e/1FAIpQLSe0fvk-I-O0CnV0ISjcq5pPUb_lQSilmvsZtYWMEkUASonboQ/viewform"
-/-- The Vibecheck hackathon sign-up form. -/
-def vibecheckFormUrl : String :=
-  "https://docs.google.com/forms/d/e/1FAIpQLSeD10bRGSgyzlZ0KS7YdnX85THZ4FASLeQMGIvkrNW7PKINzg/viewform"
+/-- The post-event write-up of the Vibecheck hackathon, on LessWrong. -/
+def vibecheckWriteupUrl : String :=
+  "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon"
 /-- The invitation to the Vibecheck Zulip server. -/
 def vibecheckZulipUrl : String := "https://tinyurl.com/vibecheck2026"
 /-- The promo animation: a hand-written canvas page under `public/`, embedded on the Vibecheck
